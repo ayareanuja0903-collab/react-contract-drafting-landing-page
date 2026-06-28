@@ -8,13 +8,14 @@ The project showcases modern frontend development practices, reusable React comp
 
 # 🚀 Live Demo
 
-> https://your-live-demo-link.vercel.app
+> http://localhost:5173/#home
 
 ---
 
 # 📸 Preview
 
-> Add screenshots here
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/04141325-82e2-4ec4-9787-638ce00f7545" />
+
 
 - Hero Section
 - Curriculum
@@ -127,7 +128,7 @@ npm -v
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/contract-drafting-landing-page.git
+git clone https://github.com/ayareanuja0903-collab/contract-drafting-landing-page.git
 ```
 
 ### 2. Navigate to the project folder
@@ -278,63 +279,12 @@ During this project, I gained hands-on experience with:
 
 ---
 
-# 🎤 Interview Explanation
-
-### Project Name
-
-**Contract Drafting & Freelancing Course Landing Page**
-
-### Project Description
-
-This project is a responsive landing page developed using React.js, Vite, and Tailwind CSS. It is designed to promote an online Contract Drafting and Freelancing course.
-
-The application follows a component-based architecture where every section, such as Hero, Curriculum, Faculty, Pricing, Testimonials, FAQ, Contact, and Footer, is built as an independent reusable React component.
-
-To improve maintainability, all static content is stored in separate data files instead of being hardcoded inside components. Tailwind CSS is used to build a modern and responsive user interface with minimal custom CSS.
-
-This project helped me strengthen my React fundamentals, component reusability, responsive design techniques, project organization, and frontend development best practices.
-
----
-
-# 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-
-```bash
-git checkout -b feature-name
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push the branch.
-
-```bash
-git push origin feature-name
-```
-
-5. Open a Pull Request.
-
----
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
----
-
 # 👩‍💻 Author
 
 **Anuja Ayare**
 
-- GitHub: https://github.com/your-github-username
-- LinkedIn: https://linkedin.com/in/your-linkedin-profile
+- GitHub: https://github.com/ayareanuja0903-collab
+- LinkedIn: https://linkedin.com/in/anuja-pawar-ayare/
 
 ---
 
