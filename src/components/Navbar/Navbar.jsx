@@ -1,93 +1,53 @@
-import { useState } from "react";
-import { HiMenuAlt3, HiX } from "react-icons/hi";
-import useScroll from "../../hooks/useScroll";
-import Button from "../Button";
-
-const navLinks = [
-  { name: "Home", href: "#home" },
-  { name: "Highlights", href: "#highlights" },
-  { name: "Curriculum", href: "#curriculum" },
-  { name: "Faculty", href: "#faculty" },
-  { name: "Benefits", href: "#benefits"},
-  { name: "Pricing", href: "#pricing" },
-  { name: "FAQ", href: "#faqs" },
-  { name: "Contact", href: "#contact" },
-];
+import { Link } from "react-scroll";
+import { FaArrowRight } from "react-icons/fa";
+import "./Navbar.css";
 
 const Navbar = () => {
-  const { isScrolled } = useScroll();
-  const [mobileMenu, setMobileMenu] = useState(false);
+  const navItems = [
+    "home",
+    "highlights",
+    "curriculum",
+    "faculty",
+    "benefits",
+    "pricing",
+    "faq",
+    "contact",
+  ];
 
   return (
-    <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-white shadow-lg py-3"
-          : "bg-transparent py-5"
-      }`}
-    >
-      <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
+    <nav className="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
         {/* Logo */}
-        <a
-          href="#home"
-          className="text-2xl font-bold text-blue-700"
-        >
+        <h1 className="text-3xl font-bold text-blue-700">
           Lawctopus
-        </a>
+        </h1>
 
-        {/* Desktop Menu */}
-        <nav className="hidden lg:flex items-center gap-8">
-          {navLinks.map((item) => (
-            <a
-              key={item.name}
-              href={item.href}
-              className="font-medium text-gray-700 hover:text-blue-600 transition"
-            >
-              {item.name}
-            </a>
-          ))}
-
-          <a href="#pricing">
-            <Button>Enroll Now</Button>
-          </a>
-        </nav>
-
-        {/* Mobile Menu Button */}
-        <button
-          onClick={() => setMobileMenu(!mobileMenu)}
-          className="lg:hidden text-3xl text-gray-700"
-        >
-          {mobileMenu ? <HiX /> : <HiMenuAlt3 />}
-        </button>
-      </div>
-
-      {/* Mobile Menu */}
-      {mobileMenu && (
-        <div className="lg:hidden bg-white shadow-lg">
-          <nav className="flex flex-col gap-5 p-6">
-            {navLinks.map((item) => (
-              <a
-                key={item.name}
-                href={item.href}
-                onClick={() => setMobileMenu(false)}
-                className="font-medium text-gray-700 hover:text-blue-600 transition"
+        {/* Navigation */}
+        <ul className="flex items-center gap-8">
+          {navItems.map((item) => (
+            <li key={item}>
+              <Link
+                to={item}
+                spy={true}
+                smooth={true}
+                offset={-80}
+                duration={500}
+                activeClass="active"
+                className="nav-link cursor-pointer"
               >
-                {item.name}
-              </a>
-            ))}
+                {item.charAt(0).toUpperCase() + item.slice(1)}
+              </Link>
+            </li>
+          ))}
+        </ul>
 
-            <a
-              href="#pricing"
-              onClick={() => setMobileMenu(false)}
-            >
-              <Button className="w-full">
-                Enroll Now
-              </Button>
-            </a>
-          </nav>
-        </div>
-      )}
-    </header>
+        {/* Button */}
+        <button className="group inline-flex items-center gap-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-indigo-600 hover:to-blue-600 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:shadow-2xl transition-all duration-300">
+              Enroll Now
+              <FaArrowRight className="group-hover:translate-x-1 transition-transform duration-300" />
+            </button>
+      </div>
+    </nav>
   );
 };
 

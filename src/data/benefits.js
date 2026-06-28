@@ -1,48 +1,54 @@
 import {
-  Award,
-  Trophy,
-  MonitorPlay,
-  Users,
-  Infinity,
-  BadgeCheck,
-} from "lucide-react";
+  FiAward,
+  FiBookOpen,
+  FiUsers,
+  FiVideo,
+  FiBriefcase,
+  FiFileText,
+} from "react-icons/fi";
 
 const benefits = [
   {
-    icon: Award,
-    title: "Official Course Certificate",
+    id: 1,
+    icon: FiAward,
+    title: "Official Certificate",
     description:
-      "Receive an official course completion certificate after successfully completing the program.",
+      "Receive an industry-recognized certificate after successful course completion.",
   },
   {
-    icon: Trophy,
-    title: "Excellence Awards",
+    id: 2,
+    icon: FiBookOpen,
+    title: "Practical Learning",
     description:
-      "Merit certificates are awarded to top-performing learners for outstanding performance.",
+      "Learn through real contracts, assignments, and live drafting exercises.",
   },
   {
-    icon: MonitorPlay,
-    title: "Free Webinar Access",
+    id: 3,
+    icon: FiUsers,
+    title: "Expert Mentorship",
     description:
-      "Get complimentary access to webinars on contract drafting and legal practice.",
+      "Get guidance from experienced legal professionals throughout the course.",
   },
   {
-    icon: Users,
-    title: "Exclusive Alumni Community",
+    id: 4,
+    icon: FiVideo,
+    title: "Free Webinars",
     description:
-      "Join our alumni network for internships, job updates, and exclusive course discounts.",
+      "Attend exclusive webinars on legal drafting and contract management.",
   },
   {
-    icon: Infinity,
-    title: "Lifetime Access",
-    description:
-      "Access all recordings, study material, and future updates anytime.",
-  },
-  {
-    icon: BadgeCheck,
+    id: 5,
+    icon: FiBriefcase,
     title: "Career Support",
     description:
-      "Receive career guidance, portfolio reviews, and freelancing support from experts.",
+      "Resume review, interview preparation, and internship opportunities.",
+  },
+  {
+    id: 6,
+    icon: FiFileText,
+    title: "Lifetime Resources",
+    description:
+      "Enjoy lifetime access to templates, recordings, and study materials.",
   },
 ];
 

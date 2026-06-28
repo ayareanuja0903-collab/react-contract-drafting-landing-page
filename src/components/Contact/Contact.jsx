@@ -46,7 +46,7 @@ const Contact = () => {
     <section id="contact" className="py-16 px-6 bg-gray-50">
       <div className="max-w-3xl mx-auto">
 
-       <div className="text-center mb-16 pt-10">
+       <div className="text-center mb-16">
   <span className="inline-block px-4 py-2 rounded-full bg-violet-100 text-violet-700 font-semibold text-sm">
     📞 CONTACT US
   </span>

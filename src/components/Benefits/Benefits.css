@@ -1,0 +1,148 @@
+/* =========================
+   Swiper Container
+========================= */
+
+.benefits-swiper {
+  padding: 20px 10px 70px;
+}
+
+.benefits-swiper .swiper-slide {
+  height: auto;
+}
+
+/* =========================
+   Card
+========================= */
+
+.benefit-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 35px 30px;
+  height: 100%;
+  border: 1px solid #e5e7eb;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+.benefit-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 50px rgba(37, 99, 235, 0.15);
+  border-color: #2563eb;
+}
+
+/* =========================
+   Icon
+========================= */
+
+.benefit-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 30px;
+  margin-bottom: 25px;
+  transition: .4s;
+}
+
+.benefit-card:hover .benefit-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+/* =========================
+   Title
+========================= */
+
+.benefit-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   Description
+========================= */
+
+.benefit-description {
+  color: #6b7280;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+/* =========================
+   Swiper Arrows
+========================= */
+
+.swiper-button-next,
+.swiper-button-prev {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+  color: #2563eb;
+  transition: .3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* =========================
+   Pagination
+========================= */
+
+.swiper-pagination {
+  bottom: 5px !important;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: #cbd5e1;
+  opacity: 1;
+  transition: .3s;
+}
+
+.swiper-pagination-bullet-active {
+  width: 35px;
+  border-radius: 20px;
+  background: #2563eb;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width:768px){
+
+.benefit-card{
+    padding:28px 22px;
+}
+
+.benefit-title{
+    font-size:20px;
+}
+
+.benefit-description{
+    font-size:15px;
+}
+
+.swiper-button-next,
+.swiper-button-prev{
+    display:none;
+}
+
+}
